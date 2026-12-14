@@ -1,9 +1,9 @@
 fuel,total_mw
-Battery,23509.558918
+Battery,24659.558918
 Battery/Battery,433.8095
 Battery/Other,108.0
 Battery/Solar,21116.8877
-Battery/Wind Turbine,811.7529999999999
+Battery/Wind Turbine,54.94
 Geothermal,53.0
 Geothermal/Battery,9.435
 Gravity via Rail,44.0
@@ -11,7 +11,7 @@ Natural Gas,675.7
 Natural Gas/Battery,458.1699966430664
 Pumped-Storage hydro,500.0
 Solar,794.83
-Solar/Battery,17530.904047
+Solar/Battery,17377.404047
 Water,5.0
 Wind Turbine,2771.544
 Wind Turbine/Battery,794.84
